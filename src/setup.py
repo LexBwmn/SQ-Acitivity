@@ -4,8 +4,8 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setuptools.setup(
-    name="dedreira-awesomecalculator", # Replace with your own username
-    version= "1.0.0",
+    name="LexBwmn-awesomecalculator", # Replace with your own username
+    version= "1.0.1",
     author="Daniel Edreira",
     author_email="dedreira@github.com",
     description="An awesome calculator package",
